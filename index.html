@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="map.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Heat Map</title>
+  </head>
+  <body>
+    <h1 id="title">Monthly Global Land-Surface Temperature</h1>
+    <p id="description">1753 - 2015: base temperature 8.66℃</p>
+    <svg></svg>
+    <div
+      id="tooltip"
+      style="
+        position: absolute;
+        opacity: 0;
+        background: white;
+        border: 1px solid #333;
+        padding: 6px;
+        pointer-events: none;
+      "
+    ></div>
+
+    <script src="script.js" type="module"></script>
+    <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+  </body>
+</html>
